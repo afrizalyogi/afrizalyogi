@@ -1,34 +1,34 @@
 <p align="center">
   <a href="https://afrizalyogi.my.id">
-    <img src="https://raw.githubusercontent.com/afrizalyogi/afrizalyogi/b7745f5e915215576532ce7710e146fc8724ee73/assets/profile.svg" alt="Afrizal Yogi P. · Building Full-Stack Systems and Workflow Automation" width="100%" />
+    <img src="https://raw.githubusercontent.com/afrizalyogi/afrizalyogi/b6240d27a428ad2feef7ff6929170a9faf589dd0/assets/profile.svg" alt="Afrizal Yogi P. · Building Full-Stack Systems and Workflow Automation" width="100%" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://labs.aycorp.id">
-    <img src="https://raw.githubusercontent.com/afrizalyogi/afrizalyogi/b7745f5e915215576532ce7710e146fc8724ee73/assets/about.svg" alt="Built production systems for Indonesian enterprises. Shipped: 1M+ requests across 100+ universities in 4 countries; enterprise load time under 1s (Lighthouse 40 to 99); 10+ ops hours saved weekly. Built: banking cash management, company ERP, cloud reseller platform, online exam platform, AI agent orchestrator, RAG chatbot SaaS, regulatory report validation, link management platform, automation pipelines, internship portal. Core stack: TypeScript, PostgreSQL, React/Next.js, SvelteKit." width="100%" />
+    <img src="https://raw.githubusercontent.com/afrizalyogi/afrizalyogi/b6240d27a428ad2feef7ff6929170a9faf589dd0/assets/about.svg" alt="Built production systems for Indonesian enterprises. Shipped: 1M+ requests across 100+ universities in 4 countries; enterprise load time under 1s (Lighthouse 40 to 99); 10+ ops hours saved weekly. Built: banking cash management, company ERP, cloud reseller platform, online exam platform, AI agent orchestrator, RAG chatbot SaaS, regulatory report validation, link management platform, automation pipelines, internship portal. Core stack: TypeScript, PostgreSQL, React/Next.js, SvelteKit." width="100%" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/afrizalyogi/afrizalyogi/b7745f5e915215576532ce7710e146fc8724ee73/assets/stack.svg" alt="Language stack" width="100%" />
+  <img src="https://raw.githubusercontent.com/afrizalyogi/afrizalyogi/b6240d27a428ad2feef7ff6929170a9faf589dd0/assets/stack.svg" alt="Language stack" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/afrizalyogi/afrizalyogi/b7745f5e915215576532ce7710e146fc8724ee73/assets/year.svg" alt="Contributions in the last year" width="100%" />
+  <img src="https://raw.githubusercontent.com/afrizalyogi/afrizalyogi/b6240d27a428ad2feef7ff6929170a9faf589dd0/assets/year.svg" alt="Contributions in the last year" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/afrizalyogi/afrizalyogi/b7745f5e915215576532ce7710e146fc8724ee73/assets/game.gif" alt="Space Shooter: my contributions, under attack" width="100%" />
+  <img src="https://raw.githubusercontent.com/afrizalyogi/afrizalyogi/b6240d27a428ad2feef7ff6929170a9faf589dd0/assets/game.gif" alt="Space Shooter: my contributions, under attack" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/afrizalyogi/afrizalyogi/b7745f5e915215576532ce7710e146fc8724ee73/assets/city.svg" alt="3D contribution city" width="100%" />
+  <img src="https://raw.githubusercontent.com/afrizalyogi/afrizalyogi/b6240d27a428ad2feef7ff6929170a9faf589dd0/assets/city.svg" alt="3D contribution city" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://afrizalyogi.github.io/afrizalyogi/chess/">
-    <img src="https://raw.githubusercontent.com/afrizalyogi/afrizalyogi/b7745f5e915215576532ce7710e146fc8724ee73/assets/chess-board.svg" alt="Play chess against my bot" width="100%" />
+    <img src="https://raw.githubusercontent.com/afrizalyogi/afrizalyogi/b6240d27a428ad2feef7ff6929170a9faf589dd0/assets/chess-board.svg" alt="Play chess against my bot" width="100%" />
   </a>
 </p>
 
